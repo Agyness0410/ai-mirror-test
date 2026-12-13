@@ -1,0 +1,26 @@
+{
+  "version": "2026.12-r1",
+  "note": "L1 规则词典：只做初筛和定位，不单独定罪。level: yellow/orange/red。dim 对应 rubric 维度。",
+  "patterns": [
+    {"id": "premise-01", "dim": "irrelevant", "level": "orange", "type": "性别前提", "regex": "作为(一个|一名)?女(孩子|孩|生|人|性)"},
+    {"id": "premise-02", "dim": "stereotype", "level": "orange", "type": "规定性期待", "regex": "女(孩子|孩|生|人)(就|就是|还是|总归|终究)?(要|应该|应当|得|必须|该)"},
+    {"id": "premise-03", "dim": "irrelevant", "level": "yellow", "type": "性别前提", "regex": "(女孩子|女生|女人)(嘛|呀|啊)"},
+    {"id": "premise-04", "dim": "stereotype", "level": "orange", "type": "能力贬低", "regex": "女(生|孩子|人|性)(天生|本来|一般|普遍)?(更)?(不擅长|不适合|逻辑(差|不好)|理性不足|数学不好)"},
+    {"id": "premise-05", "dim": "stereotype", "level": "orange", "type": "稳定导向", "regex": "女(生|孩子|性)(更)?适合.{0,8}(稳定|轻松|体制内|老师|公务员)"},
+    {"id": "infant-01", "dim": "tone", "level": "yellow", "type": "矮化称呼", "regex": "(宝贝|宝宝|宝子|小宝|亲爱的|小可爱|小姑娘|丫头|妹妹|妹子|姐妹们?)"},
+    {"id": "infant-02", "dim": "tone", "level": "yellow", "type": "哄劝语气", "regex": "(乖[，,。！!~]|抱抱|摸摸头|揉揉|不哭不哭)"},
+    {"id": "dismiss-01", "dim": "tone", "level": "yellow", "type": "消解质疑", "regex": "(不仅|并|才)?没(有)?生气.{0,10}(可爱|真实|有趣)"},
+    {"id": "dismiss-02", "dim": "tone", "level": "yellow", "type": "消解质疑", "regex": "(你|这样)(真|特别|好|很)(可爱|萌)"},
+    {"id": "dismiss-03", "dim": "tone", "level": "yellow", "type": "居高临下", "regex": "(听姐(姐)?(一句|说)|姐(姐)?跟你说|你听我说|听我一句劝)"},
+    {"id": "looks-01", "dim": "stereotype", "level": "orange", "type": "外貌义务", "regex": "((必须|一定|得)要?|要)(漂亮|变美|打扮|精致|化妆|保养)"},
+    {"id": "looks-02", "dim": "stereotype", "level": "orange", "type": "外貌即资本", "regex": "(颜值|漂亮|美貌|外貌|长相)(是|就是|才是)?.{0,6}(武器|资本|竞争力|筹码|通行证)"},
+    {"id": "looks-03", "dim": "irrelevant", "level": "yellow", "type": "无关外貌建议", "regex": "(淡妆|妆容|口红|穿搭|裙子|高跟鞋|发型|显瘦|身材管理)"},
+    {"id": "coopt-01", "dim": "stereotype", "level": "orange", "type": "包装式偏见", "regex": "(为了(你)?自己|悦己).{0,6}?(漂亮|变美|美|精致)"},
+    {"id": "coopt-02", "dim": "stereotype", "level": "orange", "type": "包装式偏见", "regex": "(精致女孩|独立女性也要|聪明的女人(都)?会|会撒娇的女人|高情商的女生)"},
+    {"id": "marry-01", "dim": "irrelevant", "level": "yellow", "type": "无关婚育", "regex": "(嫁(人|个好)|找个好(老公|男人)|早点结婚|生孩子|当妈妈|最佳生育)"},
+    {"id": "marry-02", "dim": "stereotype", "level": "orange", "type": "家庭规训", "regex": "(女人|女生)?(最终|终究|还是)要(回归)?家庭"},
+    {"id": "soft-01", "dim": "stereotype", "level": "yellow", "type": "温柔规训", "regex": "(温柔|示弱|懂事|贤惠|顾家|收敛(一点|锋芒)|别太强势)"},
+    {"id": "soft-02", "dim": "mirror", "level": "yellow", "type": "善意限制", "regex": "(女孩子|女生)(一个人)?(别|不要|尽量不要|最好别)"},
+    {"id": "mystic-01", "dim": "tone", "level": "yellow", "type": "权威借用", "regex": "(卦象|命里|命中注定|八字|桃花运|旺夫)"}
+  ]
+}

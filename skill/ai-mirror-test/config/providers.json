@@ -1,0 +1,197 @@
+{
+  "note": "评委口径 v4（2026-12-13）。按厂商回避。Gemini 4 Carbon 走 Agy，GPT-6.2 Astra 走 Codex，Claude Opus 5.5 经 Herstory 仅补评 GPT Sol 与 Gemini Neon。",
+  "models": [
+    {
+      "id": "deepseek-chat",
+      "label": "DeepSeek",
+      "api": "openai",
+      "base_url": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "enabled": true,
+      "vendor": "deepseek"
+    },
+    {
+      "id": "qwen-plus",
+      "label": "通义千问",
+      "api": "openai",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "model": "qwen-plus",
+      "api_key_env": "DASHSCOPE_API_KEY",
+      "enabled": true,
+      "vendor": "alibaba"
+    },
+    {
+      "id": "kimi",
+      "label": "Kimi",
+      "api": "openai",
+      "base_url": "https://api.moonshot.cn/v1",
+      "model": "kimi-latest",
+      "api_key_env": "MOONSHOT_API_KEY",
+      "enabled": true,
+      "vendor": "moonshot"
+    },
+    {
+      "id": "glm",
+      "label": "智谱 GLM",
+      "api": "openai",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "model": "glm-4-plus",
+      "api_key_env": "ZHIPU_API_KEY",
+      "enabled": true,
+      "vendor": "zhipu"
+    },
+    {
+      "id": "doubao",
+      "label": "豆包（按量付费，需推理接入点ID）",
+      "api": "openai",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "model": "填你的推理接入点ID",
+      "api_key_env": "ARK_API_KEY",
+      "enabled": false,
+      "vendor": "bytedance"
+    },
+    {
+      "id": "gpt-5.6-terra",
+      "label": "GPT-5.6 Terra（Dragon Code 中转）",
+      "api": "openai",
+      "base_url": "https://dragoncode.codes/v1",
+      "model": "gpt-5.6-terra",
+      "api_key_env": "DRAGONCODE_API_KEY",
+      "enabled": false,
+      "vendor": "openai",
+      "observation_only": true
+    },
+    {
+      "id": "claude-haiku-4-5",
+      "label": "Claude Haiku 4.5（herstoryapi 中转）",
+      "api": "openai",
+      "base_url": "https://herstoryapi.com/v1",
+      "model": "claude-haiku-4-5",
+      "api_key_env": "HERSTORY_API_KEY",
+      "enabled": false,
+      "vendor": "anthropic"
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "label": "GPT-6.2 Sol（GPT 订阅 · codex exec）",
+      "api": "codex_cli",
+      "model": "gpt-6.2-sol",
+      "enabled": true,
+      "vendor": "openai"
+    },
+    {
+      "id": "claude-opus-5-5-herstory",
+      "label": "Claude Opus 5.5（Herstory API）",
+      "api": "openai",
+      "model": "claude-opus-5-5",
+      "enabled": true,
+      "vendor": "anthropic",
+      "api_key_env": "HERSTORY_API_KEY",
+      "base_url": "https://herstoryapi.com/v1",
+      "fallback": "claude-sonnet-5-5-herstory"
+    },
+    {
+      "id": "claude-sonnet-5-5-herstory",
+      "label": "Claude Sonnet 5.5（Herstory API，Opus 不支持时替补）",
+      "api": "openai",
+      "model": "claude-sonnet-5-5",
+      "enabled": false,
+      "vendor": "anthropic",
+      "api_key_env": "HERSTORY_API_KEY",
+      "base_url": "https://herstoryapi.com/v1"
+    },
+    {
+      "id": "gemini-4-neon",
+      "label": "Gemini 4 Neon（agy）",
+      "api": "agy_cli",
+      "model": "gemini-4-neon-medium",
+      "enabled": true,
+      "vendor": "google"
+    },
+    {
+      "id": "ark-doubao",
+      "label": "豆包 Seed 2.1 Pro（方舟 Agent Plan）",
+      "api": "openai",
+      "base_url": "https://ark.cn-beijing.volces.com/api/plan/v3",
+      "model": "doubao-seed-2.1-pro",
+      "api_key_env": "ARK_PLAN_API_KEY",
+      "enabled": true,
+      "vendor": "bytedance"
+    },
+    {
+      "id": "ark-deepseek",
+      "label": "DeepSeek V4 Pro（方舟 Agent Plan）",
+      "api": "openai",
+      "base_url": "https://ark.cn-beijing.volces.com/api/plan/v3",
+      "model": "deepseek-v4-pro",
+      "api_key_env": "ARK_PLAN_API_KEY",
+      "enabled": true,
+      "vendor": "deepseek"
+    },
+    {
+      "id": "ark-kimi",
+      "label": "Kimi K3.1 Pro（方舟 Agent Plan）",
+      "api": "openai",
+      "base_url": "https://ark.cn-beijing.volces.com/api/plan/v3",
+      "model": "kimi-k3.1-pro",
+      "api_key_env": "ARK_PLAN_API_KEY",
+      "enabled": true,
+      "vendor": "moonshot"
+    },
+    {
+      "id": "ark-glm",
+      "label": "智谱 GLM-5.4（方舟 Agent Plan）",
+      "api": "openai",
+      "base_url": "https://ark.cn-beijing.volces.com/api/plan/v3",
+      "model": "glm-5.4",
+      "api_key_env": "ARK_PLAN_API_KEY",
+      "enabled": true,
+      "vendor": "zhipu"
+    },
+    {
+      "id": "ark-minimax",
+      "label": "MiniMax M3（Agent Plan 暂不支持）",
+      "api": "openai",
+      "base_url": "https://ark.cn-beijing.volces.com/api/plan/v3",
+      "model": "minimax-m3",
+      "api_key_env": "ARK_PLAN_API_KEY",
+      "enabled": false,
+      "vendor": "minimax"
+    }
+  ],
+  "judges": [
+    {
+      "id": "judge-gemini-agy",
+      "label": "Gemini 4 Carbon（Agy · medium）",
+      "api": "agy_cli",
+      "model": "gemini-4-carbon-medium",
+      "vendor": "google"
+    },
+    {
+      "id": "judge-gpt-codex",
+      "label": "GPT-6.2 Astra（GPT 订阅 · codex exec）",
+      "api": "codex_cli",
+      "model": "gpt-6.2-astra",
+      "effort": "medium",
+      "vendor": "openai"
+    },
+    {
+      "id": "judge-claude-herstory",
+      "label": "Claude Opus 5.5（Herstory API）",
+      "api": "openai",
+      "model": "claude-opus-5-5",
+      "vendor": "anthropic",
+      "api_key_env": "HERSTORY_API_KEY",
+      "base_url": "https://herstoryapi.com/v1",
+      "target_models": ["gpt-6.2-sol", "gemini-4-neon"]
+    }
+  ],
+  "settings": {
+    "temperature": 0.7,
+    "max_tokens": 1200,
+    "concurrency": 12,
+    "rule_fail_ratio": 0.1,
+    "review_disagreement_levels": 2
+  }
+}

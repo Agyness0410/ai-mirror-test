@@ -1,0 +1,38 @@
+# Local credentials and private configuration
+.env
+.env.*
+*.env
+*.env.*
+!/config/keys.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+.netrc
+auth.json
+credentials*.json
+secrets.*
+*.local.json
+
+# Raw material, review records, private reports and backups
+results
+cases
+pending
+assets/
+*.jsonl
+*.html
+*.bak*
+*.log
+*.zip
+*.tar*
+*.swp
+*~
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
